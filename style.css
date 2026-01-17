@@ -1,0 +1,381 @@
+/* 1. ASOSIY BACKGROUND */
+body {
+    background: #4ac7ed;
+    background: radial-gradient(circle, rgba(74, 199, 237, 1) 20%, rgba(1, 160, 159, 1) 65%, rgba(4, 0, 255, 1) 100%);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding-top: 70px;
+}
+
+/* 2. MENYU */
+.navbar {
+    background: rgb(135, 211, 255) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar-brand img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.nav-link {
+    color: #000000 !important;
+    margin: 0 5px;
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #000000 !important;
+    background-color: rgba(135, 211, 255, 0.3);
+}
+
+/* 3. CAROUSEL - AYLANMASIN, TO'XTAB TURSIN */
+.carousel {
+    margin: 20px auto;
+    max-width: 1200px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(102, 98, 98, 0.2);
+}
+
+/* Carousel autoplay o'chirish */
+.carousel-item {
+    position: relative;
+    transition: none !important; /* Aylanmasin */
+}
+
+/* Carousel item'lar faqat manual ravishda almashtirilsin */
+.carousel-inner {
+    transition: none !important; /* Aylanmasin */
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.carousel-caption {
+    background: rgba(82, 82, 82, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    left: 10%;
+    right: auto;
+    max-width: 500px;
+    backdrop-filter: blur(5px);
+}
+
+/* Carousel control tugmalari */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background: rgba(135, 211, 255, 0.8);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0 20px;
+    transition: all 0.3s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background: rgba(74, 199, 237, 0.9);
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* 4. MAHSULOTLAR */
+#products-container {
+    padding: 20px 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    border: 1px solid #3794ff;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    background: rgb(84, 115, 255);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    transform: translateY(-5px) scale(1.02);
+    background: rgb(94, 125, 255);
+}
+
+.card-img-container {
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 10px 0;
+    color: white;
+}
+
+.badge {
+    background: #3498db;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 2px solid white;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #4ac7ed, #01a09f);
+    border: none;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #01a09f, #4ac7ed);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(1, 160, 159, 0.4);
+}
+
+/* 5. SAVAT */
+.modal-content {
+    border-radius: 10px;
+    border: 2px solid #3794ff;
+    background: linear-gradient(135deg, #87d3ff, #4ac7ed);
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #2c3e50, #1a252f);
+    color: white;
+    border-radius: 8px 8px 0 0;
+    border-bottom: 2px solid #3794ff;
+}
+
+.modal-title {
+    font-weight: 600;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(55, 148, 255, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+.cart-item:hover {
+    background-color: rgba(135, 211, 255, 0.2);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.cart-item img {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    object-fit: cover;
+    border: 2px solid #3794ff;
+}
+
+#checkout-btn {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#checkout-btn:hover {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+}
+
+/* 6. FOOTER */
+footer {
+    background: linear-gradient(135deg, #2c3e50, #1a252f);
+    color: white;
+    padding: 40px 0 20px;
+    margin-top: 40px;
+    border-top: 3px solid #3794ff;
+}
+
+footer a {
+    color: #87d3ff !important;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #4ac7ed !important;
+    text-decoration: underline;
+}
+
+footer h5 {
+    color: #87d3ff;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* 7. YUQORIGA CHIQISH TUGMASI */
+#scrollToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #4ac7ed, #01a09f);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    display: none;
+    cursor: pointer;
+    z-index: 1000;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#scrollToTop:hover {
+    background: linear-gradient(135deg, #01a09f, #4ac7ed);
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* 8. KATEGORIYA RANGLARI */
+.bg-kostyum { 
+    background: linear-gradient(135deg, #3498db, #2980b9) !important; 
+    color: white !important;
+}
+.bg-jinsilar { 
+    background: linear-gradient(135deg, #2ecc71, #27ae60) !important; 
+    color: white !important;
+}
+.bg-futbolka { 
+    background: linear-gradient(135deg, #f39c12, #d68910) !important; 
+    color: white !important;
+}
+.bg-kurtka { 
+    background: linear-gradient(135deg, #e74c3c, #c0392b) !important; 
+    color: white !important;
+}
+
+/* 9. TELEFON UCHUN */
+@media (max-width: 768px) {
+    body {
+        padding-top: 60px;
+    }
+    
+    .carousel-item img {
+        height: 300px;
+    }
+    
+    .carousel-caption {
+        left: 5%;
+        right: 5%;
+        max-width: 90%;
+        padding: 15px;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 40px;
+        height: 40px;
+        margin: 0 10px;
+    }
+    
+    .card {
+        margin: 10px;
+    }
+    
+    .navbar-nav {
+        text-align: center;
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 250px;
+    }
+    
+    .carousel-caption h3 {
+        font-size: 18px;
+    }
+    
+    .carousel-caption p {
+        font-size: 14px;
+    }
+    
+    footer {
+        padding: 30px 15px 15px;
+        text-align: center;
+    }
+    
+    footer .social-icons {
+        justify-content: center;
+        margin-top: 15px;
+    }
+    
+    #scrollToTop {
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+}
+.align-items-center {
+    align-items: center;
+    text-align: center;
+    color: transparent;
+    background: linear-gradient(111deg, rgba(250, 250, 250, 1) 0%, rgba(255, 174, 0, 1) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Agar faqat sariq rang kerak bo'lsa */
+.align-items-center {
+    align-items: center;
+    text-align: center;
+    color: #FFAE00; /* Sariq rang */
+}

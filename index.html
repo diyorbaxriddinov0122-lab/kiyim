@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Shop</title>
+    <!-- Faqat Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font iconlar -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Bizning style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://avatars.mds.yandex.net/i?id=6038d94a2bc1d94db9a62ccbd442551e29734943-5658961-images-thumbs&n=13" 
+                     alt="Logo">
+                Men's Shop
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active home-nav" href="index.html">
+                            <i class="bi bi-house"></i> Bosh sahifa
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                            <i class="bi bi-grid"></i> Kiyimlar
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="Futbolka.html" data-category="Futbolka">Futbolkalar</a></li>
+                            <li><a class="dropdown-item" href="Jinsilar.html" data-category="Jinsilar">Jinsilar</a></li>
+                            <li><a class="dropdown-item" href="Kostyumlar.html" data-category="Kostyum">Kostyumlar</a></li>
+                            <li><a class="dropdown-item" href="Kurtkalar.html" data-category="Kurtka">Kurtkalar</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#cartModal">
+                            <i class="bi bi-cart"></i> Savat
+                            <span id="cart-count" class="badge bg-danger">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Contact.html">
+                            <i class="bi bi-telephone"></i> Bog'lanish
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CAROUSEL -->
+    <div class="container mt-5 pt-4">
+        <div id="carouselExample" class="carousel slide" data-bs-ride="false" data-bs-interval="false">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://allso.uz/img_catalog_parent/3_size_m_uz.jpg" class="d-block w-100" alt="..." style="height: 400px; object-fit: cover;">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="..." style="height: 400px; object-fit: cover;">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="..." style="height: 400px; object-fit: cover;">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+<hr>
+    <h1 class="fw-bold mt-4 align-items-center position-absaluta">Erkaklar kiyimlari</h1>
+<hr>
+    <!-- MAHSULOTLAR -->
+    <div class="container my-5">
+        <div class="row" id="products-container">
+            <!-- Mahsulotlar shu yerda ko'rinadi -->
+        </div>
+    </div>
+
+    <!-- SAVAT MODAL -->
+    <div class="modal fade" id="cartModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">🛒 Savat</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="cart-items">
+                    <!-- Savatdagi narsalar -->
+                </div>
+                <div class="modal-footer">
+                    <div>
+                        <strong>Jami: $<span id="cart-total">0</span></strong>
+                    </div>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Yopish</button>
+                    <button type="button" class="btn btn-success" id="checkout-btn">Buyurtma</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Men's Shop</h5>
+                    <p>Erkaklar kiyimlari do'koni</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Aloqa</h5>
+                    <p>+998 90 123 45 67<br>info@mensshop.uz</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Ijtimoiy tarmoqlar</h5>
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-telegram"></i></a>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center">© 2025 Men's Shop. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- Yukoriga chiqish -->
+    <button id="scrollToTop"><i class="bi bi-arrow-up"></i></button>
+
+    <!-- Skriptlar -->
+    <script src="db.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
